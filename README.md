@@ -37,7 +37,7 @@ TripWise is a premium, AI-powered travel planning application designed to help s
 
 * **Frontend:** Next.js 16 (App Router), Tailwind CSS v4, Lucide Icons[cite: 3]
 * **Backend:** Next.js API Routes (Serverless Architecture)[cite: 3]
-* **AI Engine:** Groq (Llama 3.3 70B) & Together AI (Llama 3.1 8B)[cite: 3]
+* **AI Engine:** gemini (Llama 3.3 70B) & Together AI (Llama 3.1 8B)[cite: 3]
 * **Mapping UI:** Leaflet.js & OpenStreetMap API[cite: 3]
 * **PDF Compilers:** html2canvas-pro & jsPDF[cite: 3]
 
